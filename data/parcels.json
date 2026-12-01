@@ -1,0 +1,42 @@
+[
+    {
+        "id": "P101",
+        "weight": 5,
+        "priority": 10,
+        "deadline": 2,
+        "value": 100,
+        "destination": "A"
+    },
+    {
+        "id": "P102",
+        "weight": 3,
+        "priority": 8,
+        "deadline": 1,
+        "value": 80,
+        "destination": "B"
+    },
+    {
+        "id": "P103",
+        "weight": 4,
+        "priority": 6,
+        "deadline": 3,
+        "value": 60,
+        "destination": "C"
+    },
+    {
+        "id": "P104",
+        "weight": 2,
+        "priority": 9,
+        "deadline": 1,
+        "value": 90,
+        "destination": "D"
+    },
+    {
+        "id": "P105",
+        "weight": 6,
+        "priority": 5,
+        "deadline": 4,
+        "value": 50,
+        "destination": "C"
+    }
+]

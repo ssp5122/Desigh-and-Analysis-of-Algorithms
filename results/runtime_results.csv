@@ -1,0 +1,7 @@
+Algorithm,Input size,Average time (seconds)
+Merge Sort,5,6.07299996772781e-06
+Merge Sort,100,0.00038547700001799966
+Knapsack,5,2.5052999990293757e-05
+Knapsack,100,0.000390183000054094
+Dijkstra,5,1.3436000008368865e-05
+Nearest Neighbor,4,5.143000016687438e-06

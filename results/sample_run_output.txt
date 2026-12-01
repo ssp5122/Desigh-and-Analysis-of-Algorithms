@@ -1,0 +1,40 @@
+====================================================
+                 MINI COURIER PLANNER
+====================================================
+
+1. PARCEL PRIORITIZATION
+P104 | Deadline: 1 | Priority: 9
+P102 | Deadline: 1 | Priority: 8
+P101 | Deadline: 2 | Priority: 10
+P103 | Deadline: 3 | Priority: 6
+P105 | Deadline: 4 | Priority: 5
+
+2. OPTIMAL PACKING PLAN
+P104 | Weight: 2 kg | Value: 90
+P102 | Weight: 3 kg | Value: 80
+P101 | Weight: 5 kg | Value: 100
+Total Weight: 10 kg
+Vehicle Capacity: 10 kg
+Maximum Total Value: 270
+
+3. SHORTEST PATHS
+Depot to A: Depot -> B -> A | Distance: 3 km
+Depot to B: Depot -> B | Distance: 2 km
+Depot to D: Depot -> B -> A -> D | Distance: 6 km
+
+4. FINAL DELIVERY ROUTE
+Depot -> B -> A -> D -> Depot
+Total Route Distance: 12 km
+
+5. PERFORMANCE ANALYSIS
+Merge Sort | Input size: 5 | Average time: 0.0000047349 seconds
+Merge Sort | Input size: 100 | Average time: 0.0001745885 seconds
+Knapsack | Input size: 5 | Average time: 0.0000066384 seconds
+Knapsack | Input size: 100 | Average time: 0.0001180707 seconds
+Dijkstra | Input size: 5 | Average time: 0.0000042179 seconds
+Nearest Neighbor | Input size: 4 | Average time: 0.0000012710 seconds
+Runtime data saved to results/runtime_results.csv
+
+====================================================
+                 PLANNING COMPLETED
+====================================================
