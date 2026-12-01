@@ -1,5 +1,4 @@
 def nearest_neighbor(distance_matrix, start="Depot"):
-    """Nearest-neighbor approximation for a round-trip delivery route."""
     if start not in distance_matrix:
         raise ValueError(f"Unknown start location: {start}")
 
